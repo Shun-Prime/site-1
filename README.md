@@ -1,8 +1,8 @@
 # Shun’s Planet
 
-[View live demo](https://shun-planet.github.io/site-1/)
+[View live demo](https://shun-prime.github.io/site-1/)
 
-My first personal landing page with custom typography, illustrations and CSS positioning. This is an early design study. [Current portfolio](https://shun-planet.github.io/Shun-planet/).
+My first personal landing page with custom typography, illustrations and CSS positioning. This is an early design study. [Current portfolio](https://shun-prime.github.io/Shun-Prime/).
 
 ## Local preview
 
